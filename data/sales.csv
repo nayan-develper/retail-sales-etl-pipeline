@@ -1,0 +1,4 @@
+transaction_id,date,customer_id,product_id,quantity,unit_price,total_amount
+1001,2025-01-01,C001,P101,2,19.99,39.98
+1002,2025-01-01,C002,P102,1,29.99,29.99
+1003,2025-01-02,C003,P103,3,15.99,47.97
